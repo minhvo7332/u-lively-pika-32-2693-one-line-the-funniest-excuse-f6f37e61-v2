@@ -4,7 +4,11 @@
 - Competition: One Line: The Funniest Excuse for Being Late to Work — $2 total, 1st $0.63, top 10 paid, FREE entry
 - Entry title (for submit): "Marathon-Adopted Commuter: 214th Place Excuse"
 - Repo: https://github.com/minhvo7332/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61-v2
-- Commit (HEAD at build): `b44a27a19e4a3957af61768e27e9a058ffc894d7`
+- Entry commit (kit-checked): `b44a27a19e4a3957af61768e27e9a058ffc894d7`
+  (main.py + README.md + .makefun/owner.json + .gitignore). BUILD_NOTES.md
+  itself was committed after the check in a follow-up commit; the check
+  was re-run on the final HEAD with the identical result (only
+  transcripts_present fails, as expected — see below).
 - Repo created on GitHub: 2026-12-18T09:40:46Z (after opening 2026-12-18T09:30:00Z)
 - R1 cutoff: 08:30 +07 19/12 (2026-12-19T01:30:00Z). Entries close: 16:30 +07 20/12. Result due 2027-01-11.
 
