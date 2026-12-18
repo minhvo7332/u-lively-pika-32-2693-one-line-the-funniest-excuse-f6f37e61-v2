@@ -16,8 +16,9 @@ import os
 # The entry: one line, 127 characters / 129 bytes UTF-8, authored for
 # this competition. Thesis: a dead car forces a jog, and the jog is
 # hijacked by a reversal — a marathon adopts the commuter at mile 3 —
-# landing on a counted consequence: 214th place, and a medal ceremony
-# still to attend. Two beats plus a counted consequence, in 127 chars.
+# and the punchline is a counted consequence: 214th place, with a medal
+# ceremony still to attend before work. Two beats plus a counted
+# consequence, in 127 chars.
 ENTRY = (
     "My car wouldn't start, so I jogged; "
     "a marathon adopted me at mile 3 and I finished 214th "
